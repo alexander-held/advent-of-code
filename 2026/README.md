@@ -1,0 +1,17 @@
+# Advent of Code 2026
+
+Solutions to Advent of Code 2026 puzzles: https://adventofcode.com/2026.
+
+What is each day about?
+- `01`: most common entries in a list
+- `02`:
+- `03`:
+- `04`:
+- `05`:
+- `06`:
+- `07`:
+- `08`:
+- `09`:
+- `10`:
+- `11`:
+- `12`:
