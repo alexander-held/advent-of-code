@@ -4,7 +4,7 @@ Solutions to Advent of Code 2026 puzzles: https://adventofcode.com/2026.
 
 What is each day about?
 - `01`: most common entries in a list
-- `02`:
+- `02`: distances between points on cyclic pattern
 - `03`:
 - `04`:
 - `05`:
