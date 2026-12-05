@@ -6,7 +6,7 @@ What is each day about?
 - `01`: most common entries in a list
 - `02`: distances between points on cyclic pattern
 - `03`: counting squares on a 2d grid
-- `04`:
+- `04`: shortest repeating patterns in strings
 - `05`:
 - `06`:
 - `07`:
