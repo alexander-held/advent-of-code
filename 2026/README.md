@@ -7,7 +7,7 @@ What is each day about?
 - `02`: distances between points on cyclic pattern
 - `03`: counting squares on a 2d grid
 - `04`: shortest repeating patterns in strings
-- `05`:
+- `05`: pressing buttons to reach microwave states
 - `06`:
 - `07`:
 - `08`:
