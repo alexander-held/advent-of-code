@@ -8,7 +8,7 @@ What is each day about?
 - `03`: counting squares on a 2d grid
 - `04`: shortest repeating patterns in strings
 - `05`: pressing buttons to reach microwave states
-- `06`:
+- `06`: reconstructing square grid from neighbor information
 - `07`:
 - `08`:
 - `09`:
