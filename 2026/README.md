@@ -9,7 +9,7 @@ What is each day about?
 - `04`: shortest repeating patterns in strings
 - `05`: pressing buttons to reach microwave states
 - `06`: reconstructing square grid from neighbor information
-- `07`:
+- `07`: solving system of linear equations
 - `08`:
 - `09`:
 - `10`:
